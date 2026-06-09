@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">CreditAppDemo</string>
+    <string name="add_loan">Add Loan Application</string>
 </resources>
